@@ -1,11 +1,13 @@
 databases:
   - name: mini-crm-db
+    plan: free
     databaseName: mini_crm
     user: mini_crm
 
 services:
   - type: web
     name: mini-crm-api
+    plan: free
     runtime: python
     rootDir: backend
     buildCommand: pip install -r requirements.txt

@@ -26,3 +26,5 @@ services:
         value: mock
       - key: AI_MOCK_MODE
         value: "True"
+      - key: ALLOWED_ORIGINS
+        value: https://mini-crm-web-llb5.onrender.com
